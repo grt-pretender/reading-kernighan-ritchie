@@ -1,2 +1,2 @@
-# read-korean
-AI skill for reading and studying Korean texts
+# reading-kernighan-ritchie
+My journey through the exercises from The C Programming Language) 
