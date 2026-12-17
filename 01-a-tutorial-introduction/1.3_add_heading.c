@@ -18,10 +18,6 @@ int main()
   fahr = lower;
   while (fahr <= upper) {
     celsius = (5.0/9.0) * (fahr-32.0);
-
-    /* for int type:
-    celsius = 5 * (fahr-32) / 9;
-    */
     
     printf ("%3.0f %9.1f\n", fahr, celsius);
     fahr = fahr + step;
