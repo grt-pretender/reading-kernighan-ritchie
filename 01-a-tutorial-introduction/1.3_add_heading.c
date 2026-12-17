@@ -9,9 +9,9 @@ int main()
   float fahr, celsius;
   int lower, upper, step;
 
-  lower = 0; /* lower threshold */
-  upper = 300; /* upper threshold */
-  step = 20; /* step */
+  lower = 0;
+  upper = 300;
+  step = 20;
 
   printf ("Temperature conversion program (Fahrenheit => Celsius)\n\n");
 
